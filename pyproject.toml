@@ -1,0 +1,16 @@
+[project]
+name = "comfyui-batch-blend"
+version = "1.0.0"
+description = "ComfyUI custom node that blends two image batches frame-by-frame using vectorised tensor ops"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.9"
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/starfieldscreensaver/comfyui-batch-blend"
+
+[tool.comfy]
+PublisherId = "starfieldscreensaver"
+DisplayName = "ComfyUI Batch Blend"
+Icon = ""
